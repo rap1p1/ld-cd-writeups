@@ -33,6 +33,15 @@
 - **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [CyberChef](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=cyberchef), [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk), [SIEM](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=siem)
 - **Writeup:** [Splunk/Rhysida/README.md](./Splunk/Rhysida/README.md)
 
+#### [Midnight RDP](./Splunk/Midnight%20RPD/README.md)
+> Reconstruct a sophisticated intrusion's timeline by correlating Windows Event, Sysmon, and PowerShell logs in Splunk, identifying RDP-based initial access, persistence, privilege escalation, and C2.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/midnight-rdp/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Defense Impairment](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=defense-impairment), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control)
+- **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
+- **Writeup:** [Splunk/Midnight RPD/README.md](./Splunk/Midnight%20RPD/README.md)
+
 ---
 
 ### Forensics
