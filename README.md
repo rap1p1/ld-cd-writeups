@@ -11,6 +11,12 @@
 - **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [MFTECmd](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=mftecmd), [Timeline Explorer](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=timeline-explorer), [JLECmd](https://github.com/EricZimmerman/JLECmd), [RegRipper](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=regripper), [Registry Explorer/RECmd](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=registry-explorerrecmd), [Strings](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=strings), [Impacket](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=impacket)
 - **Writeup:** [ELK/MaromalixNightmare/README.md](./ELK/MaromalixNightmare/README.md)
 
+#### [PaloAltoRCE - UTA0218 Lab](./ELK/PaloAltoRCE/README.md)
+> Reconstruct a Palo Alto RCE attack timeline by analyzing firewall logs in ELK, identifying initial access, reverse shell, persistence, and data exfiltration artifacts.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/paloaltorce-uta0218/
+- **Writeup:** [ELK/PaloAltoRCE/README.md](./ELK/PaloAltoRCE/README.md)
+
 ---
 
 ### Splunk
