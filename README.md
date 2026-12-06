@@ -17,6 +17,12 @@
 - **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/paloaltorce-uta0218/
 - **Writeup:** [ELK/PaloAltoRCE/README.md](./ELK/PaloAltoRCE/README.md)
 
+#### [BumbleBee - GOLD CABIN Lab](./ELK/BumbleBee%20-%20GOLD%20CABIN/README.md)
+> Correlate Windows event logs and Sysmon data across enterprise systems using ELK to reconstruct a multi-stage cyber attack from initial access to ransomware.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/bumblebee-gold-cabin/
+- **Writeup:** [ELK/BumbleBee - GOLD CABIN/README.md](./ELK/BumbleBee%20-%20GOLD%20CABIN/README.md)
+
 ---
 
 ### Splunk
