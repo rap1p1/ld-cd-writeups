@@ -23,6 +23,12 @@
 - **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/bumblebee-gold-cabin/
 - **Writeup:** [ELK/BumbleBee - GOLD CABIN/README.md](./ELK/BumbleBee%20-%20GOLD%20CABIN/README.md)
 
+#### [Maromafix Falldown - RansomHub](./ELK/Maromafix%20Falldown%20-%20RansomHub/README.md)
+> Reconstruct a multi-stage ransomware attack by correlating Windows event logs, disk artifacts, and malware analysis using Elastic, MFTECmd, RegRipper, and DNSpy.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/maromafix-falldown-ransomhub/
+- **Writeup:** [ELK/Maromafix Falldown - RansomHub/README.md](./ELK/Maromafix%20Falldown%20-%20RansomHub/README.md)
+
 ---
 
 ### Splunk
