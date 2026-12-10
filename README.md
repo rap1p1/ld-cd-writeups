@@ -29,6 +29,15 @@
 - **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/maromafix-falldown-ransomhub/
 - **Writeup:** [ELK/Maromafix Falldown - RansomHub/README.md](./ELK/Maromafix%20Falldown%20-%20RansomHub/README.md)
 
+#### [Hafnium APT Lab](./ELK/Hafnium%20APT/README.md)
+> Correlate Windows Defender, Sysmon, and Security logs in Elastic Stack to reconstruct HafinumAPT's initial access, persistence, and lateral movement TTPs.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/hafnium-apt/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access)
+- **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk)
+- **Writeup:** [ELK/Hafnium APT/README.md](./ELK/Hafnium%20APT/README.md)
+
 ---
 
 ### Splunk
