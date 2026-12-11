@@ -38,6 +38,15 @@
 - **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk)
 - **Writeup:** [ELK/Hafnium APT/README.md](./ELK/Hafnium%20APT/README.md)
 
+#### [Black Basta](./ELK/Black%20Basta/README.md)
+> Correlate Sysmon, Windows event logs, and PowerShell history to reconstruct a multi-stage Black Basta ransomware attack, identifying initial access, persistence, C2, exfiltration, and impact.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/black-basta/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Defense Impairment](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=defense-impairment), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control), [Impact](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=impact)
+- **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk), [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [CyberChef](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=cyberchef)
+- **Writeup:** [ELK/Black Basta/README.md](./ELK/Black%20Basta/README.md)
+
 ---
 
 ### Splunk
