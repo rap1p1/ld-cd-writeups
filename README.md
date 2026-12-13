@@ -47,6 +47,15 @@
 - **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk), [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [CyberChef](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=cyberchef)
 - **Writeup:** [ELK/Black Basta/README.md](./ELK/Black%20Basta/README.md)
 
+#### [Ignoble Scorpius APT](./ELK/Ignoble%20Scorpius%20APT%C2%A0-%20INSANE/README.md)
+> Apply Attack-Based Hunting principles to Splunk logs, correlating Windows and Sysmon data to identify and reconstruct a multi-stage ransomware attack.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/ignoble-scorpius-apt/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Collection](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=collection), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control), [Impact](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=impact)
+- **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
+- **Writeup:** [ELK/Ignoble Scorpius APT - INSANE/README.md](./ELK/Ignoble%20Scorpius%20APT%C2%A0-%20INSANE/README.md)
+
 ---
 
 ### Splunk
