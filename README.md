@@ -87,6 +87,15 @@
 - **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk), [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
 - **Writeup:** [Splunk/Midnight RPD/README.md](./Splunk/Midnight%20RPD/README.md)
 
+#### [FalconEye Lab](./Splunk/FalconEye/README.md)
+> Learn to use Splunk for detecting, analyzing, and investigating cybersecurity threats through log analysis, threat hunting, privilege escalation, lateral movement, and advanced attack techniques.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/falconeye/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Reconnaissance](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=reconnaissance), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control)
+- **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
+- **Writeup:** [Splunk/FalconEye/README.md](./Splunk/FalconEye/README.md)
+
 ---
 
 ### Forensics
