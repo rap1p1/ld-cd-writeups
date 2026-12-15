@@ -96,6 +96,15 @@
 - **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
 - **Writeup:** [Splunk/FalconEye/README.md](./Splunk/FalconEye/README.md)
 
+#### [Latrodectus - LunarSpider](./Splunk/Latrodectus%20-%20LunarSpider/README.md)
+> Correlate Splunk Sysmon logs and disk forensic artifacts across multiple hosts to reconstruct a multi-stage Latrodectus malware intrusion from initial access to data exfiltration.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/latrodectus-lunarspider/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Collection](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=collection), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control), [Exfiltration](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=exfiltration)
+- **Tools:** [Eric Zimmerman Tools](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=eric-zimmerman-tools), [DB Browser for SQLite](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=db-browser-for-sqlite), [Registry Explorer](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=registry-explorer), [MFTECmd](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=mftecmd), [Timeline Explorer](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=timeline-explorer), [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
+- **Writeup:** [Splunk/Latrodectus - LunarSpider/README.md](./Splunk/Latrodectus%20-%20LunarSpider/README.md)
+
 ---
 
 ### Forensics
