@@ -105,6 +105,15 @@
 - **Tools:** [Eric Zimmerman Tools](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=eric-zimmerman-tools), [DB Browser for SQLite](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=db-browser-for-sqlite), [Registry Explorer](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=registry-explorer), [MFTECmd](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=mftecmd), [Timeline Explorer](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=timeline-explorer), [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
 - **Writeup:** [Splunk/Latrodectus - LunarSpider/README.md](./Splunk/Latrodectus%20-%20LunarSpider/README.md)
 
+#### [Zoom Incident - Ignoble Scorpius APT Lab](./Splunk/Zoom%20Incident%20-%20Ignoble%20Scorpius%20APT/README.md)
+> Correlate Sysmon events and forensic artifacts across multiple hosts using Splunk to reconstruct a full ransomware kill chain, from initial compromise to domain-wide impact.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/zoom-incident-ignoble-scorpius-apt/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control), [Exfiltration](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=exfiltration), [Impact](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=impact)
+- **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk), [VirusTotal](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=virustotal), [CyberChef](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=cyberchef)
+- **Writeup:** [Splunk/Zoom Incident - Ignoble Scorpius APT/README.md](./Splunk/Zoom%20Incident%20-%20Ignoble%20Scorpius%20APT/README.md)
+
 ---
 
 ### Forensics
