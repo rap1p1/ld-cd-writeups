@@ -114,6 +114,15 @@
 - **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk), [VirusTotal](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=virustotal), [CyberChef](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=cyberchef)
 - **Writeup:** [Splunk/Zoom Incident - Ignoble Scorpius APT/README.md](./Splunk/Zoom%20Incident%20-%20Ignoble%20Scorpius%20APT/README.md)
 
+#### [RansomHub Lab](./Splunk/RansomHub/README.md)
+> Reconstruct RansomHub ransomware attack chain by correlating Splunk logs and disk artifacts to identify password spray, lateral movement, data exfiltration, and ransomware deployment tactics.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/ransomhub/
+- **Category:** [Threat Hunting](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=threat-hunting)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Defense Impairment](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=defense-impairment), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control), [Exfiltration](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=exfiltration), [Impact](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=impact)
+- **Tools:** [Splunk](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=splunk)
+- **Writeup:** [Splunk/RansomHub/README.md](./Splunk/RansomHub/README.md)
+
 ---
 
 ### Forensics
