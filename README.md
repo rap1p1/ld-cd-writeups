@@ -135,3 +135,16 @@
 - **Tactics:** [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Collection](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=collection), [Command and Control](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=command-and-control), [Exfiltration](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=exfiltration)
 - **Tools:** [PowerShell](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=powershell), [CyberChef](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=cyberchef), [Volatility 3](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=volatility-3), [Wireshark](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=wireshark)
 - **Writeup:** [Forensics/GhostTunnel/README.md](./Forensics/GhostTunnel/README.md)
+
+---
+
+### Cloud
+
+#### [AzureHunt Lab](./Cloud/AzureHunt/README.md)
+> Correlate Azure AD, Activity, and Blob Storage logs in Elastic Stack to reconstruct an attack timeline, identifying initial access, lateral movement, persistence, and data exfiltration.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/azurehunt/
+- **Category:** [Cloud Forensics](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=cloud-forensics)
+- **Tactics:** [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Collection](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=collection)
+- **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk)
+- **Writeup:** [Cloud/AzureHunt/README.md](./Cloud/AzureHunt/README.md)
