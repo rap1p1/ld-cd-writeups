@@ -148,3 +148,12 @@
 - **Tactics:** [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Collection](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=collection)
 - **Tools:** [ELK](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=elk)
 - **Writeup:** [Cloud/AzureHunt/README.md](./Cloud/AzureHunt/README.md)
+
+#### [Rogue Azure Lab](./Cloud/Rouge%20Azure/README.md)
+> Reconstruct a multi-stage Azure attack timeline by analyzing Entra ID, Audit, and Storage Blob logs using Kusto Query Language to identify initial access, persistence, privilege escalation, and data exfiltration.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/rogue-azure/
+- **Category:** [Cloud Forensics](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=cloud-forensics)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement), [Collection](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=collection), [Exfiltration](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=exfiltration)
+- **Tools:** [Azure AD Sign-in Logs](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=azure-ad-sign-in-logs), [Microsoft Sentinel](https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel), [Azure Monitor](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=azure-monitor), [KQL Query Editor](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=kql-query-editor)
+- **Writeup:** [Cloud/Rouge Azure/README.md](./Cloud/Rouge%20Azure/README.md)
