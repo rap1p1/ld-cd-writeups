@@ -175,3 +175,12 @@
 - **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement)
 - **Tools:** [Microsoft Sentinel](https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel), [Azure AD Sign-in Logs](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=azure-ad-sign-in-logs), [Azure AD Workbooks](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=azure-ad-workbooks), [Azure Monitor](https://cyberdefenders.org/blueteam-ctf-challenges/?tools=azure-monitor)
 - **Writeup:** [Cloud/DynamicEscalate/README.md](./Cloud/DynamicEscalate/README.md)
+
+#### [Shadow Token Symphony - APT29](./Cloud/Shadow%20Token%20Symphony%20-%20APT29/README.md)
+> Synthesize KQL findings across Windows events and Azure logs to reconstruct an APT29 multi-stage cloud attack, identifying persistence mechanisms and data exfiltration.
+
+- **Challenge:** https://cyberdefenders.org/blueteam-ctf-challenges/shadow-token-symphony-apt29/
+- **Category:** [Cloud Forensics](https://cyberdefenders.org/blueteam-ctf-challenges/?categories=cloud-forensics)
+- **Tactics:** [Initial Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=initial-access), [Execution](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=execution), [Persistence](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=persistence), [Privilege Escalation](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=privilege-escalation), [Stealth](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=stealth), [Credential Access](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=credential-access), [Discovery](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=discovery), [Lateral Movement](https://cyberdefenders.org/blueteam-ctf-challenges/?tactics=lateral-movement)
+- **Tools:** [Microsoft Sentinel](https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel)
+- **Writeup:** [Cloud/Shadow Token Symphony - APT29/README.md](./Cloud/Shadow%20Token%20Symphony%20-%20APT29/README.md)
